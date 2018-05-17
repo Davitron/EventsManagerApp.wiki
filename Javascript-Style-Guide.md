@@ -1,0 +1,1 @@
+The project was coded with the ES6 version of Javascript following the Airbnb style guide. Do well to go through the rules in the `.eslintrc` file located in the root directory of this project.
